@@ -29,7 +29,7 @@ variable "api_token" {
 # Ресурс, моделирующий идентификатор экземпляра программы на основе переменных
 resource "random_pet" "service_instance" {
   prefix = "${var.app_name}-${var.environment}"
-  length = 2
+  length = 3
 }
 
 output "configured_service_id" {
